@@ -1,0 +1,47 @@
+.topbar {
+  display: flex;
+  gap: 30px;
+  background: rgba(10, 20, 35, 0.85);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 8px 30px 8px 15px;
+  flex-wrap: wrap;
+  min-height: 40px;
+}
+
+.topbar-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #cfd8e3;
+}
+
+.topbar-item p {
+  font-size: 11px;
+  color: #8fa3bf;
+}
+
+.topbar-item h4 {
+  font-size: 14px;
+  color: #fff;
+}
+
+.icon {
+  font-size: 18px;
+  color: #4b8cff;
+}
+
+.icon.green {
+  color: #2dd36f;
+}
+
+.icon.blue {
+  color: #3488ff;
+}
+
+.icon.orange {
+  color: #f9a825;
+}
+
+.icon.tiny {
+  font-size: 10px;
+}

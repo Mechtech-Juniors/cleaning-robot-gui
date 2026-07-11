@@ -1,0 +1,320 @@
+.livemap-body {
+  display: flex;
+  gap: 20px;
+  padding: 20px 20px 20px 10px;
+}
+
+/* ---------- Map Card ---------- */
+.map-card-full {
+  flex: 1;
+  background: #0f172a;
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  border-radius: 18px;
+  padding: 20px;
+  min-width: 0;
+}
+
+.map-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.map-header-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.map-header-title h2 {
+  color: #ffffff;
+  font-size: 22px;
+  margin: 0;
+}
+
+.map-header-icon {
+  color: #3b82f6;
+  font-size: 20px;
+}
+
+.map-header-sub {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.map-view-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.map-view-btn:hover {
+  background: #2563eb;
+}
+
+.map-area-full {
+  background: #111827;
+  border: 1px solid rgba(148, 163, 184, 0.12);
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.map-svg {
+  width: 100%;
+  height: 620px;
+  display: block;
+}
+
+.zone-label {
+  font-size: 4px;
+  font-weight: bold;
+  text-anchor: middle;
+}
+
+@keyframes robotPulse {
+  0% {
+    stroke-opacity: 1;
+  }
+  50% {
+    stroke-opacity: 0.4;
+  }
+  100% {
+    stroke-opacity: 1;
+  }
+}
+
+.robot-pulse {
+  animation: robotPulse 1.4s ease-in-out infinite;
+}
+
+/* ---------- Legend ---------- */
+.map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(148, 163, 184, 0.12);
+  font-size: 12px;
+  color: #cbd5e1;
+}
+
+.map-legend span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.map-legend .dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.map-legend .line {
+  width: 16px;
+  height: 0;
+  border-top: 2px dashed #22c55e;
+  display: inline-block;
+}
+
+/* ---------- Side Panel ---------- */
+.map-side-panel {
+  width: 260px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.side-block {
+  background: #0f172a;
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  border-radius: 14px;
+  padding: 14px 16px;
+}
+
+.side-block p {
+  color: #94a3b8;
+  font-size: 12px;
+  margin: 0 0 6px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.side-block h3 {
+  margin: 0;
+  font-size: 20px;
+  color: #ffffff;
+}
+
+.green-text {
+  color: #22c55e !important;
+}
+
+.idle-text {
+  color: #94a3b8 !important;
+}
+
+.blue-text {
+  color: #3b82f6 !important;
+}
+
+.bar {
+  margin-top: 10px;
+  width: 100%;
+  height: 8px;
+  background: rgba(148, 163, 184, 0.15);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.bar .fill {
+  height: 100%;
+  background: linear-gradient(90deg, #3b82f6, #22d3ee);
+  border-radius: 6px;
+  transition: width 0.4s ease;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  background: #0f172a;
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  border-radius: 14px;
+  padding: 14px 16px;
+}
+
+.stat-grid p {
+  color: #94a3b8;
+  font-size: 11px;
+  margin: 0 0 4px 0;
+}
+
+.stat-grid h4 {
+  color: #ffffff;
+  font-size: 16px;
+  margin: 0;
+}
+
+/* ---------- Action Buttons ---------- */
+.action-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  color: white;
+}
+
+.btn.start {
+  background: #22c55e;
+}
+.btn.start:hover {
+  background: #16a34a;
+}
+
+.btn.pause {
+  background: #f59e0b;
+}
+.btn.pause:hover {
+  background: #d97706;
+}
+
+.btn.stop {
+  background: #ef4444;
+}
+.btn.stop:hover {
+  background: #dc2626;
+}
+
+.btn.dock {
+  background: #3b82f6;
+}
+.btn.dock:hover {
+  background: #2563eb;
+}
+
+/* ---------- Joystick (kept as provided) ---------- */
+.joystick-box {
+  background: rgba(15, 23, 42, 0.95);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 16px;
+  padding: 16px;
+  margin-top: 20px;
+}
+
+.joystick-label {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.joystick {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.joy-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.joy-btn {
+  width: 50px;
+  height: 50px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid #475569;
+  color: white;
+  font-size: 22px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.joy-btn:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.joy-center {
+  width: 50px;
+  height: 50px;
+  background: #3b82f6;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 20px;
+}
+
+.joystick-box small {
+  display: block;
+  text-align: center;
+  margin-top: 10px;
+  font-size: 12px;
+}

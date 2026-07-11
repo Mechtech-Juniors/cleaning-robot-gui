@@ -1,0 +1,78 @@
+# Slam Toolbox configuration for online async mapping in simulation
+
+slam_toolbox:
+  ros__parameters:
+    # Mode: mapping or localization
+    mode: mapping
+    
+    # Debug
+    debug_logging: false
+    throttle_scans: 1
+    
+    # Frame names
+    odom_frame: odom
+    map_frame: map
+    base_frame: base_footprint
+    scan_topic: /scan
+    
+    # Matching
+    use_scan_matching: true
+    use_scan_barycenter: true
+    minimum_travel_distance: 0.5
+    minimum_travel_heading: 0.5
+    scan_buffer_size: 10
+    scan_buffer_discount: 0.3
+    link_match_minimum_response_fine: 0.1
+    link_scan_maximum_distance: 1.5
+    loop_search_maximum_distance: 3.0
+    do_loop_closing: true
+    loop_match_minimum_chain_size: 5
+    loop_match_maximum_variance_coeff: 3.0
+    loop_match_minimum_response_fine: 0.45
+    loop_match_minimum_response_coarse: 0.35
+    loop_match_minimum_response_fine_coarse_ratio: 0.4
+    correlation_variance_coeff: 3.0
+    correspondence_search_max_length: 0.4
+    correspondence_search_angles_offset: 0.349
+    correspondence_search_angle_step: 0.02
+    correspondence_search_step: 0.05
+    
+    # Distance cell size
+    distance_variance_penalty: 0.5
+    angle_variance_penalty: 1.0
+    fine_search_angle_offset: 0.00349
+    coarse_search_angle_offset: 0.349
+    coarse_angle_resolution: 0.0349
+    minimum_angle_penalty: 0.9
+    minimum_distance_penalty: 0.5
+    use_response_expansion: true
+    
+    # Output
+    use_sim_time: true
+    map_update_interval: 1.0
+    transform_publish_period: 0.02
+    
+    # Solver
+    solver_plugin: solver_plugins::CeresSolver
+    ceres_linear_solver: SPARSE_NORMAL_CHOLESKY
+    ceres_preconditioner: SCHUR_JACOBI
+    ceres_trust_strategy: DOGLEG
+    ceres_dogleg_type: TRADITIONAL_DOGLEG
+    ceres_loss_function: HuberLoss
+    
+    # Occupancy grid
+    stack_size_to_publish: 5
+    tf_buffer_duration: 30.0
+    enable_interactive_mode: true
+    
+    # Map size and resolution
+    resolution: 0.05
+    max_laser_range: 10.0
+    minimum_time_interval: 0.5
+    transform_timeout: 0.2
+    tf_buffer_size: 8.0
+    
+    # Optimization
+    max_scan_matched_points: 500
+    max_occupancy_odds: 3.0
+    occupancy_odds_gain: 3.0

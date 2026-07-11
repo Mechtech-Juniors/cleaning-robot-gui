@@ -1,0 +1,3 @@
+collision_monitor:
+  ros__parameters:
+    stop_distance: 0.30

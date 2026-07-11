@@ -1,0 +1,39 @@
+# Teleop Keyboard Instructions
+
+To control the robot using keyboard teleop:
+
+```bash
+# Terminal:
+source /opt/ros/humble/setup.bash
+source /home/tejas/cleaning_bot/install/setup.bash
+ros2 run teleop_twist_keyboard teleop_twist_keyboard
+```
+
+## Key Commands:
+
+- **i** : Move forward
+- **,** : Move backward
+- **j** : Turn left
+- **l** : Turn right
+- **u** : Move forward-left
+- **o** : Move forward-right
+- **m** : Move backward-left
+- **.** : Move backward-right
+- **k** or **Space** : Stop
+
+## Velocity Controls:
+
+- **q** : Increase max velocity
+- **z** : Decrease max velocity
+- **w** : Increase only linear velocity
+- **x** : Decrease only linear velocity
+- **e** : Increase only angular velocity
+- **c** : Decrease only angular velocity
+
+Make sure the simulation is running in another terminal:
+
+```bash
+cd /home/tejas/cleaning_bot
+source install/setup.bash
+ros2 launch cleaning_robot_description simulation.launch.py
+```

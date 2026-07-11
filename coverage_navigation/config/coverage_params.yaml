@@ -1,0 +1,24 @@
+coverage_node:
+  ros__parameters:
+    map_frame: "map"
+
+    coverage_spacing: 0.50
+    # vertical = only up/down lines
+    # horizontal = only left/right lines
+    # both = sequential mode: generate/finish vertical first, then generate/finish horizontal
+    coverage_pattern: "both"
+    first_sweep_direction: "vertical"
+    min_polygon_points: 3
+    waypoint_step: 100.0
+    goal_timeout_sec: 120.0
+    retry_failed_goals: true
+    max_retry_count: 2
+
+    publish_markers: true
+    return_home_after_coverage: true
+    home_global_frame: map
+    home_robot_frame: base_footprint
+    cmd_vel_topic: /cmd_vel
+    clear_markers_after_complete: true
+    stop_cmd_repeat_count: 10
+    stop_cmd_rate_hz: 10.0
